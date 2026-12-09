@@ -1,0 +1,23 @@
+{
+  "title": "Negative Resolution of Problem 32 in arXiv:2511.20377v3 (Ultraproduct $\\mathrm{II}_1$ Factors)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization disproving Problem 32 (source/main.tex, lines 430–432) of S. Kunnawalkam Elayavalli, 50 Open Problems: Ultraproduct II1 factors (arXiv:2511.20377v3, August 2026).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2511.20377",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
