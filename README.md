@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4720](https://img.shields.io/badge/unsolved--science-PR%20%234720-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4720)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990820.svg)](https://doi.org/10.5281/zenodo.24990820)
+[![Verify Lean 4](https://github.com/sntntHb/ultraproduct-ii1-ucp-conjugacy-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/ultraproduct-ii1-ucp-conjugacy-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization disproving **Problem 32** (`source/main.tex`, lines 430–432) of S. Kunnawalkam Elayavalli, *50 Open Problems: Ultraproduct II1 factors* (`arXiv:2511.20377v3`, August 2026).
 
